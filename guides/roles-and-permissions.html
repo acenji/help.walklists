@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Roles and Permissions | WalkLists Help</title>
+    <meta name="description" content="Who can see and change what in WalkLists: owners and admins, campaign managers, canvassers, and members with nothing assigned yet.">
+    <link rel="canonical" href="https://help.walklists.com/guides/roles-and-permissions.html">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/guides-extra.css">
+    <meta property="og:title" content="Roles and Permissions | WalkLists Help">
+    <meta property="og:description" content="Who can see and change what in WalkLists: owners and admins, campaign managers, canvassers, and members with nothing assigned yet.">
+    <meta property="og:url" content="https://help.walklists.com/guides/roles-and-permissions.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="WalkLists">
+    <meta property="og:image" content="https://walklists.com/images/walklists.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Roles and Permissions | WalkLists Help">
+    <meta name="twitter:description" content="Who can see and change what in WalkLists: owners and admins, campaign managers, canvassers, and members with nothing assigned yet.">
+    <meta name="twitter:image" content="https://walklists.com/images/walklists.webp">
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="/" class="logo">
+            <img src="/images/walklists.webp" alt="WalkLists">
+            <span>Help Center</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle menu">
+            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="top-nav-links">
+            <a href="/" class="active">Guides</a>
+            <a href="/api/">API Reference</a>
+            <a href="https://walklists.com" target="_blank">walklists.com</a>
+            <a href="https://walklists.com/login" class="btn-app">Open App</a>
+        </div>
+    </nav>
+
+    <aside class="sidebar">
+        <div class="sidebar-section">
+            <h3>Getting Started</h3>
+            <a href="/">Home</a>
+            <a href="/guides/getting-started.html">Quick Start Guide</a>
+            <a href="/guides/account-setup.html">Account Setup</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>Field Operations</h3>
+            <a href="/guides/creating-walk-lists.html">Creating Walk Lists</a>
+            <a href="/guides/canvassing.html">Canvassing</a>
+            <a href="/guides/mobile-app.html">Mobile App</a>
+            <a href="/guides/field-deals.html">Field Deals</a>
+            <a href="/guides/team-management.html">Team Management</a>
+            <a href="/guides/roles-and-permissions.html" class="active">Roles and Permissions</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>Data &amp; Integrations</h3>
+            <a href="/guides/csv-import.html">CSV Import</a>
+            <a href="/guides/data-enrichment.html">Data Enrichment</a>
+            <a href="/guides/crm-integration.html">CRM Integration</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>Enterprise</h3>
+            <a href="/guides/sso-setup.html">SSO Setup (SAML)</a>
+            <a href="/guides/billing.html">Billing &amp; Plans</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>API</h3>
+            <a href="/api/">API Reference</a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="content-area">
+            <h1>Roles and Permissions</h1>
+            <p class="subtitle">What a person can open depends on their role and on what has been assigned to them.</p>
+
+            <h2 id="the-roles">The roles</h2>
+            <table class="data-table">
+                <thead><tr><th>Role</th><th>How someone gets it</th><th>What they work on</th></tr></thead>
+                <tbody>
+                <tr><td><strong>Owner or admin</strong></td><td>Created the organization, or was added as an admin</td><td>The whole organization</td></tr>
+                <tr><td><strong>Campaign manager</strong></td><td>A member who is assigned to one or more campaigns</td><td>Those campaigns</td></tr>
+                <tr><td><strong>Canvasser</strong></td><td>A member who is assigned to one or more walk lists</td><td>Those walk lists</td></tr>
+                <tr><td><strong>Member with nothing assigned</strong></td><td>A member with no campaign and no walk list yet</td><td>Nothing yet</td></tr>
+                </tbody>
+            </table>
+            <p>Volunteers who use a walk list's share link do not need an account. See <a href="/guides/team-management.html">Team Management</a> for how to invite people and share links.</p>
+
+            <h2 id="what-each-role-opens">What each role can open</h2>
+            <table class="data-table">
+<thead><tr><th>Page</th><th>Owner or admin</th><th>Campaign manager</th><th>Canvasser</th><th>Nothing assigned</th></tr></thead>
+<tbody>
+<tr><td>Contacts and Contact Lists</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>Create a new campaign</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>Campaigns and campaign settings</td><td>Yes</td><td>Assigned campaigns only</td><td>No</td><td>No</td></tr>
+<tr><td>Walk Lists and Generate</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td></tr>
+<tr><td>Voter files</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td></tr>
+<tr><td>Billing &amp; Usage</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td></tr>
+<tr><td>Staff</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>API keys, Webhooks, Custom Fields, Providers</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>My Walklists</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+</tbody>
+</table>
+            <p>If someone types the address of a page their role cannot open, WalkLists takes them to <strong>My Walklists</strong> and says the page is for account owners and administrators.</p>
+
+            <h2 id="owner">Owner or admin</h2>
+            <p>The side menu has every section: Home, Data, Communication Center, University and Account.</p>
+<div class="shots center">
+    <figure class="shot shot-full"><img src="/img/roles-owner-home.webp" data-full="/img/roles-owner-home-full.webp" data-zoom width="1400" height="660" loading="lazy" alt="The home page of an account owner or admin, with the full side menu"><figcaption>Owner or admin: the full menu</figcaption></figure>
+</div>
+
+            <h2 id="manager">Campaign manager</h2>
+            <p>A manager lands on <strong>My Walklists</strong>. The side menu shows My Walklists, Messages, My Profile and Delete Account.</p>
+<div class="shots center">
+    <figure class="shot shot-full"><img src="/img/roles-manager-home.webp" data-full="/img/roles-manager-home-full.webp" data-zoom width="1400" height="360" loading="lazy" alt="A campaign manager on My Walklists, with a short side menu"><figcaption>Campaign manager: My Walklists</figcaption></figure>
+</div>
+
+            <p>The Campaigns page, at <a href="https://walklists.com/campaigns">walklists.com/campaigns</a>, shows only the campaigns assigned to them, and has no button for creating a campaign.</p>
+<div class="shots center">
+    <figure class="shot shot-full"><img src="/img/roles-manager-campaigns.webp" data-full="/img/roles-manager-campaigns-full.webp" data-zoom width="1400" height="460" loading="lazy" alt="The Campaigns page of a manager, showing the one campaign assigned to them"><figcaption>A manager sees only the assigned campaign</figcaption></figure>
+</div>
+
+            <h2 id="canvasser">Canvasser</h2>
+            <p>A canvasser sees the walk lists assigned to them and starts knocking from there.</p>
+<div class="shots center">
+    <figure class="shot shot-full"><img src="/img/roles-canvasser-home.webp" data-full="/img/roles-canvasser-home-full.webp" data-zoom width="1400" height="360" loading="lazy" alt="A canvasser on My Walklists with one walk list and a Start knocking button"><figcaption>Canvasser: the assigned walk list</figcaption></figure>
+</div>
+
+            <h2 id="nothing-assigned">Member with nothing assigned</h2>
+            <p>Until a campaign or a walk list is assigned, the page says there are no walk lists yet.</p>
+<div class="shots center">
+    <figure class="shot shot-full"><img src="/img/roles-unassigned-home.webp" data-full="/img/roles-unassigned-home-full.webp" data-zoom width="1400" height="360" loading="lazy" alt="A member with nothing assigned: No walklists assigned yet"><figcaption>Nothing assigned yet</figcaption></figure>
+</div>
+
+            <h2 id="organization-wide">Actions kept for owners and admins</h2>
+            <ul>
+                <li>Actions that affect the whole organization, such as managing staff and the organization's contacts.</li>
+                <li>Changing the organization's provider settings.</li>
+            </ul>
+        </div>
+    </main>
+    <script src="/js/nav.js"></script>
+    <script src="/js/zoom.js" defer></script>
+</body>
+</html>
