@@ -1,0 +1,43 @@
+/* Route-splitting guides. Every class starts with sp- so the other guides are untouched. */
+.content-area.sp-page { max-width: 1160px; }
+.sp-crumb { font-size: 13px; color: var(--navy-500); margin: 0 0 10px; }
+.sp-ways { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 14px; }
+.content-area .sp-ways a { white-space: nowrap; padding: 5px 12px; border-radius: 20px; font-size: 13px; color: var(--navy-600); border: 1px solid var(--navy-200); text-decoration: none; }
+.content-area .sp-ways a[aria-current] { background: #0f1424; color: #fff; border-color: #0f1424; }
+.sp-hero { background: radial-gradient(900px 400px at 75% -20%, #1d2a55, #0f1424); color: #fff; border-radius: 18px; padding: 34px 30px 40px; }
+.content-area .sp-hero h1 { color: #fff; font-size: 38px; line-height: 1.15; margin: 0 0 8px; }
+.sp-hero p { color: #c9d2f0; font-size: 18px; max-width: 620px; }
+.content-area .sp-btn { display: inline-block; background: #2fd498; color: #072016; font-weight: 800; border-radius: 12px; padding: 11px 18px; margin: 12px 10px 0 0; text-decoration: none; }
+.content-area .sp-btn.alt { background: transparent; color: #fff; border: 1px solid #3a4368; }
+.sp-answer { display: grid; grid-template-columns: 2fr 1.4fr 1.4fr; gap: 14px; margin-top: -18px; padding: 0 14px; }
+.sp-card { background: #fff; border: 1px solid var(--navy-200); border-radius: 16px; padding: 16px 18px; box-shadow: 0 8px 24px rgba(15,23,42,.07); }
+.content-area .sp-card h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--navy-500); margin: 0 0 6px; border: 0; padding: 0; }
+.sp-card ul { margin: 0; padding-left: 18px; font-size: 14px; }
+.sp-card p { margin: 0; }
+.sp-page walk-sim, .sp-page walk-race { display: block; margin: 14px 0; min-height: 420px; }
+.sp-seg { display: inline-flex; flex-wrap: wrap; gap: 4px; background: var(--navy-100); border-radius: 12px; padding: 4px; margin: 6px 0; }
+.sp-seg button { border: 0; background: transparent; border-radius: 9px; padding: 6px 13px; font-weight: 700; cursor: pointer; color: var(--navy-800); }
+.sp-seg button.on { background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.1); }
+.sp-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 10px 0 14px; }
+.sp-kpis b { display: block; font-size: 30px; font-variant-numeric: tabular-nums; }
+.sp-kpis small { color: var(--navy-500); }
+.sp-cardhead { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.sp-bar { display: grid; grid-template-columns: 150px 1fr 130px; gap: 10px; align-items: center; font-size: 13.5px; padding: 3px 0; }
+.content-area .sp-bar a { text-decoration: none; }
+.sp-bar i { display: block; height: 12px; border-radius: 8px; background: #c7cede; }
+.sp-bar.me { font-weight: 800; }
+.sp-bar.me i { background: linear-gradient(90deg, #0086ad, #2fd498); }
+.sp-note { font-size: 12.5px; color: var(--navy-600); border-left: 3px solid #f59e0b; padding: 4px 10px; background: #fffbeb; }
+.sp-small { font-size: 13px; color: var(--navy-500); }
+.sp-page video { max-width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--navy-200); display: block; }
+.sp-q { margin: 14px 0; }
+.sp-q button { display: block; width: 100%; max-width: 520px; text-align: left; margin: 6px 0; border: 1px solid var(--navy-200); background: #fff; border-radius: 11px; padding: 10px 14px; font-size: 15px; cursor: pointer; }
+.sp-q button.ok { background: #dcfce7; border-color: #16a34a; }
+.sp-q button.no { background: #fee2e2; border-color: #dc2626; }
+.sp-stars { font-size: 26px; letter-spacing: 3px; }
+.sp-page details { background: #fff; border: 1px solid var(--navy-200); border-radius: 12px; padding: 10px 16px; margin: 8px 0; }
+.sp-page summary { font-weight: 700; cursor: pointer; }
+.sp-links { margin-top: 24px; }
+@media (max-width: 900px) { .sp-answer { grid-template-columns: 1fr; padding: 0; margin-top: 12px; } .sp-kpis { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .content-area .sp-hero h1 { font-size: 28px; } .sp-bar { grid-template-columns: 105px 1fr 82px; font-size: 12px; } }
+@media print { .sp-ways, .sp-page walk-sim, .sp-page walk-race, .sp-page video { display: none; } }
