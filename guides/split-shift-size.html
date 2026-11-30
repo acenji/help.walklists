@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Size by Shift | WalkLists Help</title>
+    <meta name="description" content="Set the size of each walk list from how long one volunteer walks.">
+    <link rel="canonical" href="https://help.walklists.com/guides/split-shift-size.html">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/guides-extra.css">
+    <meta property="og:title" content="Size by Shift | WalkLists Help">
+    <meta property="og:description" content="Set the size of each walk list from how long one volunteer walks.">
+    <meta property="og:url" content="https://help.walklists.com/guides/split-shift-size.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="WalkLists">
+    <meta property="og:image" content="https://walklists.com/images/walklists.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Size by Shift | WalkLists Help">
+    <meta name="twitter:description" content="Set the size of each walk list from how long one volunteer walks.">
+    <meta name="twitter:image" content="https://walklists.com/images/walklists.webp">
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="/" class="logo">
+            <img src="/images/walklists.webp" alt="WalkLists">
+            <span>Help Center</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle menu">
+            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="top-nav-links">
+            <a href="/" class="active">Guides</a>
+            <a href="/api/">API Reference</a>
+            <a href="https://walklists.com" target="_blank">walklists.com</a>
+            <a href="https://walklists.com/login" class="btn-app">Open App</a>
+        </div>
+    </nav>
+
+    <aside class="sidebar">
+        <div class="sidebar-section">
+            <h3>Getting Started</h3>
+            <a href="/">Home</a>
+            <a href="/guides/getting-started.html">Quick Start Guide</a>
+            <a href="/guides/account-setup.html">Account Setup</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>Field Operations</h3>
+            <a href="/guides/creating-walk-lists.html">Creating Walk Lists</a>
+            <a href="/guides/canvassing.html">Canvassing</a>
+            <a href="/guides/mobile-app.html">Mobile App</a>
+            <a href="/guides/field-deals.html">Field Deals</a>
+            <a href="/guides/team-management.html">Team Management</a>
+            <a href="/guides/roles-and-permissions.html">Roles and Permissions</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>Route Splitting</h3>
+            <a href="/guides/route-splitting.html">Which way to use</a>
+            <a href="/guides/split-neighbourhoods.html">Neighbourhoods</a>
+            <a href="/guides/split-balanced.html">Balanced sizes</a>
+            <a href="/guides/split-walking-time.html">Walking time</a>
+            <a href="/guides/split-manual-lasso.html">Manual lasso</a>
+            <a href="/guides/split-block-sides.html">Block sides</a>
+            <a href="/guides/split-whole-street.html">Whole street</a>
+            <a href="/guides/split-shift-size.html" class="active">Size by shift</a>
+            <a href="/guides/split-by-volunteer.html">By volunteer</a>
+            <a href="/guides/split-pick-streets.html">Pick streets</a>
+            <a href="/guides/split-and-assign.html">Split and assign</a>
+            <a href="/guides/split-your-own-outlines.html">Your own outlines</a>
+            <a href="/guides/split-nearest-doors.html">Nearest doors</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>Data &amp; Integrations</h3>
+            <a href="/guides/csv-import.html">CSV Import</a>
+            <a href="/guides/data-enrichment.html">Data Enrichment</a>
+            <a href="/guides/crm-integration.html">CRM Integration</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>Enterprise</h3>
+            <a href="/guides/sso-setup.html">SSO Setup (SAML)</a>
+            <a href="/guides/billing.html">Billing &amp; Plans</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>API</h3>
+            <a href="/api/">API Reference</a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="content-area">
+            <h1>Size by Shift</h1>
+            <p class="subtitle">Say how long one volunteer walks, and WalkLists sets how many stops go in a list.</p>
+            <div class="shots center">
+    <figure class="shot" style="width:360px"><img src="/img/split-shift-panel.webp" data-full="/img/split-shift-panel-full.webp" data-zoom width="312" height="168" loading="lazy" alt="Size by shift: 2 hours at 20 doors per hour gives about 35 doors per list"><figcaption>Two hours at 20 doors per hour</figcaption></figure>
+</div>
+            <h2 id="steps">Steps</h2>
+            <ol>
+<li>Open your campaign, open the <strong>Walk Lists</strong> tab and start a <strong>Field Map</strong> (or a PDF). The Generate screen shows the ways to split your doors as cards, each drawn on your own doors.</li>
+<li>Under <strong>Size by shift</strong>, choose <strong>1 hour</strong>, <strong>2 hours</strong> or <strong>3 hours</strong>.</li>
+<li>Adjust <strong>Doors per hour</strong> if your teams are faster or slower (it starts at 20).</li>
+<li>Optionally enter the number of <strong>Walkers</strong> to see how the lists compare with your team.</li>
+<li>Click <strong>Generate Field Map</strong> (or <strong>Generate PDF walk list</strong>).</li>
+</ol>
+            <h2 id="how">How the size is worked out</h2>
+            <p>Hours times doors per hour, less one eighth for return visits: 2 hours at 20 is 35. A list holds 5 to 100 stops. You can still change <strong>Stops per route</strong> afterwards.</p>
+            <h2 id="know">Good to know</h2>
+            <p>Lists are cut by number of doors, so a list can end in the middle of a block.</p>
+            <p><a href="/guides/route-splitting.html">All the ways to split doors</a></p>
+        </div>
+    </main>
+    <script src="/js/nav.js"></script>
+    <script src="/js/zoom.js" defer></script>
+</body>
+</html>

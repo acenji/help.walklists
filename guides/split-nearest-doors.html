@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nearest Doors | WalkLists Help</title>
+    <meta name="description" content="Volunteers take the closest free doors, held for them so nobody else gets the same one.">
+    <link rel="canonical" href="https://help.walklists.com/guides/split-nearest-doors.html">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/guides-extra.css">
+    <meta property="og:title" content="Nearest Doors | WalkLists Help">
+    <meta property="og:description" content="Volunteers take the closest free doors, held for them so nobody else gets the same one.">
+    <meta property="og:url" content="https://help.walklists.com/guides/split-nearest-doors.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="WalkLists">
+    <meta property="og:image" content="https://walklists.com/images/walklists.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nearest Doors | WalkLists Help">
+    <meta name="twitter:description" content="Volunteers take the closest free doors, held for them so nobody else gets the same one.">
+    <meta name="twitter:image" content="https://walklists.com/images/walklists.webp">
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="/" class="logo">
+            <img src="/images/walklists.webp" alt="WalkLists">
+            <span>Help Center</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle menu">
+            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="top-nav-links">
+            <a href="/" class="active">Guides</a>
+            <a href="/api/">API Reference</a>
+            <a href="https://walklists.com" target="_blank">walklists.com</a>
+            <a href="https://walklists.com/login" class="btn-app">Open App</a>
+        </div>
+    </nav>
+
+    <aside class="sidebar">
+        <div class="sidebar-section">
+            <h3>Getting Started</h3>
+            <a href="/">Home</a>
+            <a href="/guides/getting-started.html">Quick Start Guide</a>
+            <a href="/guides/account-setup.html">Account Setup</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>Field Operations</h3>
+            <a href="/guides/creating-walk-lists.html">Creating Walk Lists</a>
+            <a href="/guides/canvassing.html">Canvassing</a>
+            <a href="/guides/mobile-app.html">Mobile App</a>
+            <a href="/guides/field-deals.html">Field Deals</a>
+            <a href="/guides/team-management.html">Team Management</a>
+            <a href="/guides/roles-and-permissions.html">Roles and Permissions</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>Route Splitting</h3>
+            <a href="/guides/route-splitting.html">Which way to use</a>
+            <a href="/guides/split-neighbourhoods.html">Neighbourhoods</a>
+            <a href="/guides/split-balanced.html">Balanced sizes</a>
+            <a href="/guides/split-walking-time.html">Walking time</a>
+            <a href="/guides/split-manual-lasso.html">Manual lasso</a>
+            <a href="/guides/split-block-sides.html">Block sides</a>
+            <a href="/guides/split-whole-street.html">Whole street</a>
+            <a href="/guides/split-shift-size.html">Size by shift</a>
+            <a href="/guides/split-by-volunteer.html">By volunteer</a>
+            <a href="/guides/split-pick-streets.html">Pick streets</a>
+            <a href="/guides/split-and-assign.html">Split and assign</a>
+            <a href="/guides/split-your-own-outlines.html">Your own outlines</a>
+            <a href="/guides/split-nearest-doors.html" class="active">Nearest doors</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>Data &amp; Integrations</h3>
+            <a href="/guides/csv-import.html">CSV Import</a>
+            <a href="/guides/data-enrichment.html">Data Enrichment</a>
+            <a href="/guides/crm-integration.html">CRM Integration</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>Enterprise</h3>
+            <a href="/guides/sso-setup.html">SSO Setup (SAML)</a>
+            <a href="/guides/billing.html">Billing &amp; Plans</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>API</h3>
+            <a href="/api/">API Reference</a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="content-area">
+            <h1>Nearest Doors</h1>
+            <p class="subtitle">No lists to hand out: a volunteer asks for doors and gets the five closest free ones, held for them.</p>
+            <div class="shots center">
+    <figure class="shot"><img src="/img/split-nearest-doors-phone.webp" data-full="/img/split-nearest-doors-phone-full.webp" data-zoom width="390" height="844" loading="lazy" alt="The field map on a phone with five doors held for the walker"><figcaption>Five doors held for this walker</figcaption></figure>
+</div>
+            <h2 id="steps">For the volunteer</h2>
+            <ol>
+<li>Open the field link on your phone, pick your name and allow location.</li>
+<li>Tap <strong>Give me 5 doors</strong>.</li>
+<li>Tap a door in the list (or its pin) and log the result.</li>
+<li>Tap <strong>Top up to 5 doors</strong> when you want more.</li>
+<li>Tap <strong>I’m leaving</strong> to give your doors back.</li>
+</ol>
+            <h2 id="rules">How holding works</h2>
+            <ul>
+<li>Two people can never hold the same door. Your doors have a blue ring; other people’s have a purple ring when you are zoomed in. Another person’s new doors can take up to about a minute to appear on your map.</li>
+<li>A hold ends when the door gets a result, when you leave, or 20 minutes after your last logged result (or after taking the doors, if you log none).</li>
+<li>A door with a result in the last 12 hours is not offered again.</li>
+<li>Without a signal you keep the doors you have.</li>
+</ul>
+            <h2 id="know">Good to know</h2>
+            <p>Nearest doors works in the web field map that opens from your link. It is not in the phone app yet.</p>
+            <p><a href="/guides/route-splitting.html">All the ways to split doors</a></p>
+        </div>
+    </main>
+    <script src="/js/nav.js"></script>
+    <script src="/js/zoom.js" defer></script>
+</body>
+</html>
