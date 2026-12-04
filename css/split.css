@@ -51,3 +51,4 @@
 .sp-wide img { max-width: 100%; height: auto; border: 1px solid var(--navy-200); border-radius: 12px; }
 .sp-wide figcaption { font-size: 13px; color: var(--navy-500); }
 .sp-page figure.shot.sp-wide { width: auto; max-width: 760px; }
+.sp-short p { margin: 0 0 10px; }
