@@ -1,12 +1,13 @@
 // Route-splitting guides: the numbers and the quiz. The data is written into each page.
 (function () {
+    // A guide without the numbers block still gets its quiz.
     var el = document.getElementById('split-data');
-    if (!el) return;
-    var D = JSON.parse(el.textContent), walkers = '3', measure = 'walkSecondsPerDoor';
+    var D = el ? JSON.parse(el.textContent) : null, walkers = '3', measure = 'walkSecondsPerDoor';
     var higher = { doorsPerWalkerHour: true, doorsDone: true };
     var show = { walkSecondsPerDoor: function (v) { return Math.round(v) + ' s'; }, doorsPerWalkerHour: function (v) { return v.toFixed(1) + ' an hour'; }, doorGap: function (v) { return Math.round(v) + ' doors apart'; }, doorsDone: function (v) { return Math.round(v) + ' doors'; } };
     function clock(s) { var m = Math.round(s / 60); return Math.floor(m / 60) + ' h ' + (m % 60) + ' m'; }
     function draw() {
+        if (!D) return;
         var k = document.getElementById('sp-kpis');
         if (k) {
             var r = D.ways[D.current][walkers];

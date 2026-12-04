@@ -41,3 +41,13 @@
 @media (max-width: 900px) { .sp-answer { grid-template-columns: 1fr; padding: 0; margin-top: 12px; } .sp-kpis { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .content-area .sp-hero h1 { font-size: 28px; } .sp-bar { grid-template-columns: 105px 1fr 82px; font-size: 12px; } }
 @media print { .sp-ways, .sp-page walk-sim, .sp-page walk-race, .sp-page video { display: none; } }
+/* The eight-section pages */
+.sp-page .sp-hero { padding-bottom: 28px; }
+.sp-short { border-left: 5px solid #0086ad; }
+.sp-table { overflow-x: auto; }
+.sp-table table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+.sp-table th, .sp-table td { border: 1px solid var(--navy-200); padding: 8px 10px; text-align: left; vertical-align: top; }
+.sp-wide { margin: 14px 0; }
+.sp-wide img { max-width: 100%; height: auto; border: 1px solid var(--navy-200); border-radius: 12px; }
+.sp-wide figcaption { font-size: 13px; color: var(--navy-500); }
+.sp-page figure.shot.sp-wide { width: auto; max-width: 760px; }
