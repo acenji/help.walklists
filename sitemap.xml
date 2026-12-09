@@ -93,4 +93,10 @@
   <url><loc>https://help.walklists.com/guides/split-balanced.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://help.walklists.com/guides/split-connected-street-path.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://help.walklists.com/guides/split-neighbourhoods.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url>
+    <loc>https://help.walklists.com/guides/route-splitting-on-your-phone.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
