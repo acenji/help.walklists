@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Your Own Outlines Walk Lists | WalkLists Help</title>
+    <meta name="description" content="Upload a file of wards, precincts or districts and get one walk list per area. How to prepare the file, read the panel, and what is left out of the lists.">
+    <link rel="canonical" href="https://help.walklists.com/guides/split-your-own-outlines.html">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/guides-extra.css">
+    <meta property="og:title" content="Your Own Outlines: Wards and Precincts as Walk Lists | WalkLists Help">
+    <meta property="og:description" content="Upload a file of wards, precincts or districts and get one walk list per area. How to prepare the file, read the panel, and what is left out of the lists.">
+    <meta property="og:url" content="https://help.walklists.com/guides/split-your-own-outlines.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="WalkLists">
+    <meta property="og:image" content="https://help.walklists.com/img/split-your-own-outlines-screen-panel.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Your Own Outlines: Wards and Precincts as Walk Lists | WalkLists Help">
+    <meta name="twitter:description" content="Upload a file of wards, precincts or districts and get one walk list per area. How to prepare the file, read the panel, and what is left out of the lists.">
+    <meta name="twitter:image" content="https://help.walklists.com/img/split-your-own-outlines-screen-panel.webp">
+    <link rel="stylesheet" href="/css/split.css">
+    <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Your Own Outlines: Wards and Precincts as Walk Lists", "description": "Upload a file of wards, precincts or districts and get one walk list per area. How to prepare the file, read the panel, and what is left out of the lists.", "dateModified": "2026-12-12", "mainEntityOfPage": "https://help.walklists.com/guides/split-your-own-outlines.html", "author": {"@type": "Organization", "name": "WalkLists"}, "publisher": {"@type": "Organization", "name": "WalkLists"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which files can I upload?", "acceptedAnswer": {"@type": "Answer", "text": "A zipped shapefile (.zip) with its .prj file, or a GeoJSON file. Up to 20 MB, 500 areas and 50,000 points, with coordinates in latitude and longitude."}}, {"@type": "Question", "name": "How are the lists named?", "acceptedAnswer": {"@type": "Answer", "text": "After the area. WalkLists reads a name column such as name, ward name or precinct name. An area with no name is called Area 1, Area 2 and so on, and repeated names get a number in brackets."}}, {"@type": "Question", "name": "What happens to doors outside every area?", "acceptedAnswer": {"@type": "Answer", "text": "They are left out and listed under Show them. They are never moved into an area."}}, {"@type": "Question", "name": "What if two areas overlap?", "acceptedAnswer": {"@type": "Answer", "text": "A door inside both goes to the area that comes first in your file."}}, {"@type": "Question", "name": "Why does the screen say I should choose the file again?", "acceptedAnswer": {"@type": "Answer", "text": "The file stays on your computer and is not saved with the walk list. When you reopen a draft, choose it again."}}, {"@type": "Question", "name": "Why does the screen say an area stays one list?", "acceptedAnswer": {"@type": "Answer", "text": "An area much larger than your list size is not split. Check the door count of each area before you generate."}}, {"@type": "Question", "name": "Can I change the method after looking?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Click another card. Nothing is sent to the field until you generate."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Help", "item": "https://help.walklists.com/"}, {"@type": "ListItem", "position": 2, "name": "Route splitting", "item": "https://help.walklists.com/"}, {"@type": "ListItem", "position": 3, "name": "Your own outlines", "item": "https://help.walklists.com/guides/split-your-own-outlines.html"}]}]</script>
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="/" class="logo">
+            <img src="/images/walklists.webp" alt="WalkLists">
+            <span>Help Center</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle menu">
+            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="top-nav-links">
+            <a href="/" class="active">Guides</a>
+            <a href="/api/">API Reference</a>
+            <a href="https://walklists.com" target="_blank">walklists.com</a>
+            <a href="https://walklists.com/login" class="btn-app">Open App</a>
+        </div>
+    </nav>
+
+    <aside class="sidebar">
+        <div class="sidebar-section">
+            <h3>Getting Started</h3>
+            <a href="/">Home</a>
+            <a href="/guides/getting-started.html">Quick Start Guide</a>
+            <a href="/guides/account-setup.html">Account Setup</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>Field Operations</h3>
+            <a href="/guides/creating-walk-lists.html">Creating Walk Lists</a>
+            <a href="/guides/canvassing.html">Canvassing</a>
+            <a href="/guides/mobile-app.html">Mobile App</a>
+            <a href="/guides/field-deals.html">Field Deals</a>
+            <a href="/guides/team-management.html">Team Management</a>
+            <a href="/guides/roles-and-permissions.html">Roles and Permissions</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>Route Splitting</h3>
+            <a href="/guides/split-neighbourhoods.html">Neighbourhoods</a>
+            <a href="/guides/split-your-own-outlines.html" class="active">Your own outlines</a>
+                <a href="/guides/split-balanced.html">Balanced sizes</a>
+                <a href="/guides/split-connected-street-path.html">Connected street path</a>
+                <a href="/guides/split-manual-lasso.html">Manual lasso</a>
+                <a href="/guides/split-whole-street.html">Whole street</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>Data &amp; Integrations</h3>
+            <a href="/guides/csv-import.html">CSV Import</a>
+            <a href="/guides/data-enrichment.html">Data Enrichment</a>
+            <a href="/guides/crm-integration.html">CRM Integration</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>Enterprise</h3>
+            <a href="/guides/sso-setup.html">SSO Setup (SAML)</a>
+            <a href="/guides/billing.html">Billing &amp; Plans</a>
+        </div>
+        <div class="sidebar-section">
+            <h3>API</h3>
+            <a href="/api/">API Reference</a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="content-area sp-page">
+            <p class="sp-crumb"><a href="/">Help</a> / Route splitting / Your own outlines</p>
+            <header class="sp-hero"><h1>Your own outlines: how to make walk lists from your wards or precincts</h1><a class="sp-btn" href="#see">▶ See it</a><a class="sp-btn alt" href="#steps">Set it up</a></header>
+
+            <h2>1. Short answer</h2><div class="sp-card sp-short"><p><b>The problem it solves.</b> Your campaign already works by wards, precincts or districts, and the lists should match.</p><p><b>What Your own outlines does.</b> You upload a file of areas. WalkLists makes one list for each area that has doors in it, named after the area, with the doors in walking order.</p><p><b>What it does not do.</b> It does not make the lists the same size, and it does not move doors that sit outside every area.</p></div><h2>2. When to use it, and when not</h2><div class="sp-table"><table><tr><th>Use it when</th><th>Pick another when</th></tr><tr><td>You already have ward or precinct shapes in a file</td><td>You have no file: draw it with Manual lasso</td></tr><tr><td>Walkers should know which area they hold</td><td>Everyone must get nearly the same number of doors: Balanced sizes</td></tr><tr><td>You want area names on the field map and the PDF</td><td>One street is today's job: Pick a street</td></tr></table></div><p>Not sure? Look at the cards on the Generate screen. Each one shows the number of lists and the smallest and largest, on your own doors, before you choose anything.</p><h2 id="steps">3. How it works</h2><ol class="steps"><li>Prepare your file: a zipped shapefile (.zip) with its .prj file, or a GeoJSON file. It can be up to 20 MB, hold up to 500 areas and 50,000 points, and use latitude and longitude.</li><li>Open your campaign, open the <b>Walk Lists</b> tab and start a <b>Field Map</b> (or a PDF).</li><li>Click the <b>Your own outlines</b> card.</li><li>In the panel, click <b>Choose File</b> and pick your file. The screen reads it in your browser.</li><li>Read the line under the file name: it says how many areas it holds, then how many lists and doors that makes, and each area's door count.</li><li>Open <b>Show them</b> to see the doors that are outside every area.</li><li>Choose the <b>walking order</b>. Leave Street by street unless you have a reason to change it.</li><li>Click <b>Generate Field Map</b> (or <b>Generate PDF walk list</b>), then share the field link, QR code or volunteer code.</li></ol><p>The file stays on your computer and is not saved with the walk list. When you reopen a draft, choose the file again. Until you generate, canvassers see nothing.</p><h2 id="see">4. See it</h2><p><b>The panel.</b> It reports the areas, the doors in each, and the doors left out.</p><figure class="shot" style="max-width:360px"><img src="/img/split-your-own-outlines-screen-panel.webp" data-full="/img/split-your-own-outlines-screen-panel.webp" data-zoom width="346" height="473" loading="lazy" alt="The Your own outlines panel after reading a file with two areas: 2 lists, 1059 doors, Ward West 652 doors, Ward Centre 407 doors, 676 doors outside every area"><figcaption>Two wards read from a file: 1,059 doors in two lists, 676 outside.</figcaption></figure><p><b>The map.</b> Each area takes its own colour; doors outside every area are not drawn.</p><figure class="shot"><img src="/img/split-your-own-outlines-screen-map.webp" data-full="/img/split-your-own-outlines-screen-map.webp" data-zoom width="736" height="501" loading="lazy" alt="The preview map with two areas, Ward West in blue and Ward Centre in red, each holding its doors"><figcaption>The same two wards on the map, on invented doors.</figcaption></figure><p><b>The walk.</b> Choose the walkers and the speed, then press Start walking. The town and the people are invented.</p><walk-sim way="outlines" walkers="2"></walk-sim>
+            <h2>5. The numbers</h2><p>Before you hand lists out, read these four things in your preview.</p><div class="sp-table"><table><tr><th>Look at</th><th>Good sign</th><th>Do this if not</th></tr><tr><td>Doors in each area</td><td>One outing, or close</td><td>Use a smaller area in the file</td></tr><tr><td>Areas marked large</td><td>None you did not expect</td><td>Fix the file: a large area stays one list</td></tr><tr><td>Doors outside every area</td><td>None, or only doors you meant to leave out</td><td>Add an area to the file, or draw one with Manual lasso</td></tr><tr><td>Areas with no doors</td><td>Shown as no doors, no list</td><td>Nothing to fix</td></tr></table></div><p><b>What to expect.</b> In our practice town of 1,735 invented doors, a file of two wards gave two lists of 652 and 407 doors, with 676 doors outside both. On 55,000 invented doors, a file of 196 areas gave 167 lists, 54,340 doors in lists and 660 left out.</p><h2>6. Limits</h2><ul><li><b>The file has limits.</b> Up to 20 MB, 500 areas and 50,000 points, in latitude and longitude. Fix: simplify the file or keep only the areas you will walk.</li><li><b>Doors outside every area are left out.</b> Fix: add an area, or draw one with Manual lasso.</li><li><b>A very large area stays one list.</b></li><li><b>The file is not saved with the walk list.</b> Fix: choose it again when you reopen a draft.</li><li><b>On very large lists the preview covers only part of the doors.</b> The screen says so; Generate uses all of them.</li></ul><p>Each of these is a thing to look for in the preview before the field map goes out.</p>
+            <h2>7. Questions</h2><h3>Which files can I upload?</h3><p>A zipped shapefile (.zip) with its .prj file, or a GeoJSON file. Up to 20 MB, 500 areas and 50,000 points, with coordinates in latitude and longitude.</p><h3>How are the lists named?</h3><p>After the area. WalkLists reads a name column such as name, ward name or precinct name. An area with no name is called Area 1, Area 2 and so on, and repeated names get a number in brackets.</p><h3>What happens to doors outside every area?</h3><p>They are left out and listed under Show them. They are never moved into an area.</p><h3>What if two areas overlap?</h3><p>A door inside both goes to the area that comes first in your file.</p><h3>Why does the screen say I should choose the file again?</h3><p>The file stays on your computer and is not saved with the walk list. When you reopen a draft, choose it again.</p><h3>Why does the screen say an area stays one list?</h3><p>An area much larger than your list size is not split. Check the door count of each area before you generate.</p><h3>Can I change the method after looking?</h3><p>Yes. Click another card. Nothing is sent to the field until you generate.</p>
+            <h2>8. Next</h2><p><b>Check yourself.</b> Three questions: the file, the doors outside, and reopening a draft.</p><div id="sp-quiz" data-quiz="[[&quot;Which files can you upload?&quot;, [&quot;A zipped shapefile or a GeoJSON file&quot;, &quot;Only a spreadsheet&quot;, &quot;Any picture of a map&quot;], 0], [&quot;What happens to a door outside every area?&quot;, [&quot;It joins the nearest area&quot;, &quot;It is left out and listed&quot;, &quot;It is deleted&quot;], 1], [&quot;The file is not saved with the walk list. What do you do when you reopen a draft?&quot;, [&quot;Nothing&quot;, &quot;Choose the file again&quot;], 1]]"></div><p class="sp-stars" id="sp-stars" aria-live="polite"></p><p><b>Read next.</b> The site page explains what this method is and why; Creating walk lists covers the steps around it, from your campaign to the field.</p><p><a href="https://walklists.com/route-splitting/your-own-outlines">Why use Your own outlines: what it is on walklists.com</a> · <a href="/guides/creating-walk-lists.html">Creating walk lists</a> · <a href="https://walklists.com/blog/your-own-outlines-walk-lists">Article: your own outlines walk lists</a></p><p>Stuck, or a button is missing? <a href="https://walklists.com/contact">Contact us</a> and ask. <a class="sp-btn" href="https://walklists.com/login">Open the app</a></p>
+        </div>
+    </main>
+    <script src="/js/walksim.js" defer></script>
+    <script src="/js/split.js" defer></script>
+    <script src="/js/nav.js"></script>
+    <script src="/js/zoom.js" defer></script>
+</body>
+</html>
