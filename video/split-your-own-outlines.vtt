@@ -1,0 +1,139 @@
+WEBVTT
+
+00:00:00.800 --> 00:00:03.109
+Jo: My campaign works by wards, and I have the
+
+00:00:02.843 --> 00:00:04.479
+Jo: ward shapes in a file.
+
+00:00:04.782 --> 00:00:06.719
+Jo: Can the lists match the wards?
+
+00:00:07.019 --> 00:00:08.944
+Guide: Yes, with Your own outlines.
+
+00:00:09.155 --> 00:00:10.976
+Guide: By the end of this video you will know
+
+00:00:10.723 --> 00:00:13.890
+Guide: which file works, and what happens to doors outside
+
+00:00:13.625 --> 00:00:14.749
+Guide: every ward.
+
+00:00:14.790 --> 00:00:18.573
+Guide: Prepare a zipped shapefile with its .prj file, or
+
+00:00:18.308 --> 00:00:22.126
+Guide: a GeoJSON file, in latitude and longitude.
+
+00:00:22.429 --> 00:00:25.597
+Guide: Open the Walk Lists tab, start a field map,
+
+00:00:25.576 --> 00:00:28.314
+Guide: click the Your own outlines card, and choose your
+
+00:00:28.060 --> 00:00:29.022
+Guide: file.
+
+00:00:29.315 --> 00:00:30.451
+Jo: And then?
+
+00:00:30.727 --> 00:00:32.827
+Guide: The screen reads it in your browser.
+
+00:00:32.701 --> 00:00:35.334
+Guide: It says how many areas it holds, how many
+
+00:00:35.104 --> 00:00:37.865
+Guide: lists and doors that makes, and each area's door
+
+00:00:37.647 --> 00:00:40.930
+Guide: count. You get one list for each area that
+
+00:00:40.677 --> 00:00:43.055
+Guide: has doors, named after the area.
+
+00:00:43.346 --> 00:00:44.900
+Jo: What did that look like?
+
+00:00:45.176 --> 00:00:47.577
+Guide: On our practice town, a file of two wards
+
+00:00:47.324 --> 00:00:51.351
+Guide: gave two lists of 652 and 407 doors, with
+
+00:00:51.097 --> 00:00:53.696
+Guide: 676 doors outside both.
+
+00:00:53.980 --> 00:00:56.045
+Jo: What happens to those 676?
+
+00:00:56.333 --> 00:00:57.666
+Guide: They are left out.
+
+00:00:57.970 --> 00:01:01.300
+Guide: Golden nugget: they are never moved into an area.
+
+00:01:01.604 --> 00:01:03.971
+Guide: Open Show them to see them, then add an
+
+00:01:03.740 --> 00:01:06.652
+Guide: area to the file, or draw one with Manual
+
+00:01:06.410 --> 00:01:07.500
+Guide: lasso.
+
+00:01:07.776 --> 00:01:09.655
+Jo: Are the lists the same size?
+
+00:01:09.946 --> 00:01:12.963
+Guide: No. A large area stays one list, so check
+
+00:01:12.744 --> 00:01:15.354
+Guide: each area's door count before you generate.
+
+00:01:15.642 --> 00:01:17.382
+Jo: What are the file limits?
+
+00:01:17.681 --> 00:01:21.975
+Guide: Up to 20 megabytes, 500 areas and 50,000 points.
+
+00:01:22.058 --> 00:01:24.425
+Guide: If a file is too big, keep only the
+
+00:01:24.194 --> 00:01:25.829
+Guide: areas you will walk.
+
+00:01:26.120 --> 00:01:28.092
+Jo: What if I reopen a draft?
+
+00:01:28.368 --> 00:01:30.514
+Guide: The file stays on your computer and is not
+
+00:01:30.272 --> 00:01:31.791
+Guide: saved with the walk list.
+
+00:01:31.874 --> 00:01:33.219
+Guide: Choose it again.
+
+00:01:33.515 --> 00:01:35.301
+Jo: When do I use something else?
+
+00:01:35.580 --> 00:01:37.691
+Guide: If you have no file, draw it with Manual
+
+00:01:37.449 --> 00:01:40.350
+Guide: lasso. If everyone must get nearly the same number
+
+00:01:40.096 --> 00:01:42.474
+Guide: of doors, use Balanced sizes.
+
+00:01:42.765 --> 00:01:44.272
+Jo: My wards, my lists.
+
+00:01:44.569 --> 00:01:47.342
+Guide: Your wards, your lists, named after the area.
+
+00:01:47.367 --> 00:01:49.838
+Guide: Try it free at walk lists dot com.
